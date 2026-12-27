@@ -1,5 +1,5 @@
 # 💫 HI THERE! RASHYA FIKA PUTRA 💫
-I'm an Informatics student at Universitas PGRI Semarang with an interest in programming and digital design.<br>I work with Python and HTML, currently learning C++, and use Figma and Adobe Animate for design and animation.<br>Always learning, building, and exploring new things. 🚀
+I'm an Informatics student at Universitas PGRI Semarang with an interest in programming and digital design.<br>I work with Python and HTML, currently learning C++, and use Figma, Adobe Animate, and Blender for design and animation.<br>Always learning, building, and exploring new things. 🚀
 
 
 ## 🌐 FIND ME ON 🌐
